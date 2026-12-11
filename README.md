@@ -48,7 +48,6 @@ Sou analista de suporte técnico e líder de uma equipe de 4 pessoas no Grupo Ot
 
 - **[QA-ecommerce-testing](https://github.com/GabrielNarcelio/QA-ecommerce-testing)** — Portfólio de QA com testes manuais, automação Cypress, testes de API, SQL e análise de bugs em um e-commerce.
 - **[cypress-e2e-portfolio](https://github.com/GabrielNarcelio/cypress-e2e-portfolio)** — Testes automatizados end-to-end com Cypress: login, carrinho e fluxo de compras.
-- **[querybank](https://github.com/GabrielNarcelio/querybank)** — Repositório de queries SQL para a equipe de suporte, com login, documentos de conhecimento e auditoria por IA.
 - **[portfolio-gabriel-narcelio](https://github.com/GabrielNarcelio/portfolio-gabriel-narcelio)** — Meu portfólio pessoal em React e Vite.
 
 ## 📜 Certificados
